@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vehicle-map/static/css/main.323d7611.css",
+    "main.js": "/vehicle-map/static/js/main.2d1347c0.js",
+    "static/js/453.1e98cdf1.chunk.js": "/vehicle-map/static/js/453.1e98cdf1.chunk.js",
+    "index.html": "/vehicle-map/index.html",
+    "main.323d7611.css.map": "/vehicle-map/static/css/main.323d7611.css.map",
+    "main.2d1347c0.js.map": "/vehicle-map/static/js/main.2d1347c0.js.map",
+    "453.1e98cdf1.chunk.js.map": "/vehicle-map/static/js/453.1e98cdf1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.323d7611.css",
+    "static/js/main.2d1347c0.js"
+  ]
+}
